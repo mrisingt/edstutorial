@@ -496,6 +496,7 @@ function decorateSections(main) {
  * Builds a block DOM Element from a two dimensional array, string, or object
  * @param {string} blockName name of the block
  * @param {*} content two dimensional array or string or object of content
+ * TODO Why does this does not creates td/tr when a table is submitted in the da.live?
  */
 function buildBlock(blockName, content) {
   const table = Array.isArray(content) ? content : [[content]];
